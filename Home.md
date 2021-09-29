@@ -5,9 +5,9 @@
 
 ![](https://github.com/Nan-13/Dmitry-/blob/main/image/%D0%BB%D0%B0%D0%B1%D0%B0%201.1.png)
 
-Рисунок прямо здесь (выгруженный из РАМУС, выгруженный или созданный "на лету" в PLANTUML)
+![](https://github.com/Nan-13/Dmitry-/blob/main/image/%D0%BB%D0%B0%D0%B1%D0%B0%201.2.png)
 
-Ссылки на доп.материалы
+![](https://github.com/Nan-13/Dmitry-/blob/main/image/%D0%BB%D0%B0%D0%B1%D0%B0%201.3.png)
 
 ## Лабораторная 2
 
