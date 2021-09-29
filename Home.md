@@ -3,7 +3,11 @@
 
 ## Лабораторная 1
 
+Написание сочинение
+
 ![](https://github.com/Nan-13/Dmitry-/blob/main/image/%D0%BB%D0%B0%D0%B1%D0%B0%201.1.png)
+
+Писатель пишет сочинение при помощи ручки после появления идеи из вдохновения.
 
 ![](https://github.com/Nan-13/Dmitry-/blob/main/image/%D0%BB%D0%B0%D0%B1%D0%B0%201.2.png)
 
