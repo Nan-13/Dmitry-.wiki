@@ -9,6 +9,8 @@
 
 Писатель пишет сочинение при помощи ручки после появления идеи из вдохновения.
 
+## Диаграмма классов
+
 ![](https://github.com/Nan-13/Dmitry-/blob/main/image/%D0%BB%D0%B0%D0%B1%D0%B0%201.2.png)
 
 ![](https://github.com/Nan-13/Dmitry-/blob/main/image/%D0%BB%D0%B0%D0%B1%D0%B0%201.3.png)
